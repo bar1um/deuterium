@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Valentine Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg">
+    <div class="gradient"></div>
+    <div class="vignette"></div>
+    <canvas id="heartsCanvas"></canvas>
+    <canvas id="confettiCanvas"></canvas>
+  </div>
+
+  <main class="wrap">
+    <section class="card" id="card">
+      <div class="top-glow"></div>
+
+      <!-- =========================
+           1) LETTER SCREEN
+           ========================= -->
+      <div class="screen show" id="letterScreen">
+        <h1 class="title">A letter for you</h1>
+        <p class="subtitle">Read till the end.</p>
+
+        <div class="letterPaper" id="letterBox">
+          <div class="paperInner">
+
+            <p class="p"><span class="sticker">🍒</span>heyyy babbyy,</p>
+
+            <p class="p">
+              <span class="sticker">🎀</span>
+              with valentines coming soon and boards too, i couldn’t ask you to be my valentine face to face.
+            </p>
+
+            <p class="p">
+              <span class="sticker">💌</span>
+              and i also couldn’t make you a proper gift the way i wanted to.
+            </p>
+
+            <p class="p">
+              <span class="sticker">🧸</span>
+              so i decided to do it like this, because you deserve effort, time, and something that feels special.
+            </p>
+
+            <p class="p">
+              <span class="sticker">✨</span>
+              you make my days softer. you make everything feel lighter. you make me smile without even trying.
+            </p>
+
+            <p class="p">
+              <span class="sticker">💗</span>
+              to the love of my life:
+            </p>
+
+            <p class="p">
+              i don’t just like you. i adore you. i’m proud of you. i’m grateful for you.
+              and i want you to know that even when life gets stressful, i’m still choosing you.
+            </p>
+
+            <p class="p">
+              i hope you always feel loved. not only today, not only on valentine’s,
+              but in every little moment — the quiet ones too.
+            </p>
+
+            <p class="p">
+              and now i have one tiny question for you…
+            </p>
+
+            <div class="letterEnd">
+              <button class="nextHeart locked" id="nextPageBtn" disabled>
+                ❤ <span>Next page</span>
+              </button>
+              <div class="unlockMsg" id="unlockMsg">
+                Scroll to the very bottom to unlock.
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================
+           2) PROPOSAL SCREEN
+           ========================= -->
+      <div class="screen" id="proposalScreen">
+        <div class="media">
+          <img
+            src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDJycnduN213cjlqanlid3hlNHd3M3dleDh3bnhvcWRuYWtvbjljZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kZqbBT64ECtjy/giphy.gif"
+            alt="proposal gif"
+          />
+        </div>
+
+        <h1 class="title">Will you be my Valentine?</h1>
+        <p class="subtitle">You only have one correct option.</p>
+
+        <div class="buttons">
+          <button class="btn yes" id="yesBtn">
+            <span>YES</span>
+            <small>💞</small>
+          </button>
+
+          <button class="btn no" id="noBtn">
+            <span>NO</span>
+            <small>😈</small>
+          </button>
+        </div>
+      </div>
+
+      <!-- =========================
+           3) CELEBRATION SCREEN
+           ========================= -->
+      <div class="screen" id="celebrationScreen">
+        <h2 class="partyTitle">YAYYYYY YOU SAID YES!!!</h2>
+        <p class="partySub">I’m the happiest person alive right now.</p>
+
+        <div class="partyGifs">
+          <img
+            src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YXo4Z3huNWE1NGplbGR3bzRsdzh3c3RyMG5yc2QyYWM1YjQ0bGRnOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4rONkkYKUUDe0/giphy.gif"
+            alt="celebration gif 1"
+          />
+          <img
+            src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDJycnduN213cjlqanlid3hlNHd3M3dleDh3bnhvcWRuYWtvbjljZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KztT2c4u8mYYUiMKdJ/giphy.gif"
+            alt="celebration gif 2"
+          />
+        </div>
+
+        <div class="loveLine">💖💖💖💖💖</div>
+        <div class="miniText">Refresh to replay.</div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
